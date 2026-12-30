@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doğa Mobilya Aksesuar | Çorum</title>
+<meta name="description" content="Doğa Mobilya Aksesuar: masa, sandalye, yatak, baza, genç ve bebek odası, bahçe mobilyası. Osmancık Caddesi No:266, Çorum.">
+<meta name="theme-color" content="#20262D">
+<link rel="icon" href="images/ikon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --slate:#20262D; --slate-deep:#14181D; --ink:#12161B; --paper:#F5F7F7; --slot:#E3E8E9;
+  --muted:#59636C; --muted-dark:#A9B3BC; --line:#D3DADC; --line-dark:rgb(255 255 255/.14);
+  --green:#06B441;
+  --pad:clamp(20px,4vw,64px); --head:84px; --out:cubic-bezier(.2,0,0,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--slate-deep);color:var(--ink);font:400 17px/1.55 Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+svg{display:block}
+:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:4px}
+h2{font-weight:400;font-size:clamp(2.1rem,4.6vw,4.25rem);line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+section[id],footer[id]{scroll-margin-top:calc(var(--head) + 36px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* Üst menü: iki kopya, sayfanın kenarı geçerken satır satır renk değiştirir */
+.top{position:fixed;inset:0 0 auto;height:var(--head);z-index:30;pointer-events:none}
+.bar{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);color:#fff;pointer-events:auto}
+.bar.solid{background:var(--slate-deep)}
+.bar.light{color:var(--ink);background:var(--paper);clip-path:inset(100% 0 0 0);box-shadow:inset 0 -1px var(--line)}
+.logo svg{height:54px;width:141px}
+.nav{display:flex;align-items:center;gap:clamp(20px,2.6vw,40px)}
+.nav a,.nav button{position:relative;display:inline-flex;align-items:center;min-height:44px}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .25s var(--out)}
+.cart{gap:10px;padding:0 18px;border-radius:22px;box-shadow:inset 0 0 0 1px currentColor;transition:scale .15s ease-out}
+.count{min-width:1ch;font-variant-numeric:tabular-nums}
+.burger{display:none!important}
+
+/* Giriş */
+.stage{position:relative;background:var(--slate-deep)}
+.hero{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--slate-deep);color:#fff}
+.studio{position:absolute;inset:0;transform:scale(var(--s,1));transform-origin:50% 0;overflow:hidden;
+  background:linear-gradient(180deg,#1D2329 0%,#2C343C 44%,#3A434C 63%,#333C45 74%,#1E242A 100%)}
+.studio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.lamp{position:absolute;inset:-12%;transform:translate3d(var(--mx,0),var(--my,0),0);transition:transform .9s var(--out)}
+.lamp::before,.lamp::after{content:"";position:absolute;inset:0}
+.lamp::before{background:radial-gradient(62% 74% at 60% 40%,rgb(205 220 232/.34),rgb(205 220 232/.24) 25%,rgb(205 220 232/.11) 52%,rgb(205 220 232/.03) 78%,transparent)}
+.lamp::after{background:radial-gradient(46% 17% at 60% 73%,rgb(232 240 246/.5),rgb(232 240 246/.3) 32%,rgb(232 240 246/.1) 64%,transparent)}
+.grain{position:absolute;inset:0;opacity:.13;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.mark{position:absolute;left:60%;top:67%;transform:translate(-50%,-50%);width:min(300px,56vw);padding:26px 12px;text-align:center;font-size:15px;line-height:1.45;color:#fff;
+  --c:rgb(255 255 255/.65);background:
+  linear-gradient(var(--c),var(--c)) 0 0/16px 1px,linear-gradient(var(--c),var(--c)) 0 0/1px 16px,
+  linear-gradient(var(--c),var(--c)) 100% 0/16px 1px,linear-gradient(var(--c),var(--c)) 100% 0/1px 16px,
+  linear-gradient(var(--c),var(--c)) 0 100%/16px 1px,linear-gradient(var(--c),var(--c)) 0 100%/1px 16px,
+  linear-gradient(var(--c),var(--c)) 100% 100%/16px 1px,linear-gradient(var(--c),var(--c)) 100% 100%/1px 16px;background-repeat:no-repeat}
+.mark small,.slot small{display:block;font-size:13px;opacity:.85}
+.shade{position:absolute;inset:0;z-index:2;background:linear-gradient(0deg,rgb(14 17 21/.72),transparent 42%)}
+.dim{position:absolute;inset:0;z-index:4;background:#0B0E11;opacity:var(--d,0);pointer-events:none}
+.hero-text{position:absolute;z-index:3;left:var(--pad);bottom:clamp(64px,9vh,104px);max-width:min(620px,calc(100vw - var(--pad) - 96px))}
+.hero h1{font-weight:300;font-size:clamp(2.1rem,4.3vw,4rem);line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
+.hero-text p{margin-top:18px;color:#D3DAE0;max-width:38ch}
+
+/* Üste kapanan sayfa */
+.sheet{position:relative;z-index:5;margin-top:-28px;background:var(--paper);border-radius:var(--r,28px) var(--r,28px) 28px 28px;padding:clamp(72px,9vw,136px) var(--pad) clamp(80px,10vw,150px)}
+.sheet>section+section{margin-top:clamp(110px,14vw,220px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:clamp(32px,4vw,60px)}
+.head p{max-width:34ch;color:var(--muted)}
+
+.slot{position:relative;overflow:hidden;background:var(--slot);border-radius:6px;display:grid;place-items:center;text-align:center;color:#3E4850;font-size:15px;line-height:1.45}
+.slot>span{position:relative;padding:12px}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;outline:1px solid oklch(0 0 0/.1);outline-offset:-1px}
+
+/* Ürünler */
+.goods{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(40px,5vw,76px) clamp(12px,1.6vw,24px)}
+.item{grid-column:span 4}
+.item .slot{height:clamp(300px,32vw,520px)}
+.item:nth-child(1),.item:nth-child(7){grid-column:span 7}
+.item:nth-child(2),.item:nth-child(6){grid-column:span 5}
+.item:nth-child(-n+2) .slot,.item:nth-child(n+6) .slot{height:clamp(340px,42vw,680px)}
+.info{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;margin-top:16px}
+.info h3{font-weight:500;font-size:18px;line-height:1.3}
+.info p{color:var(--muted);font-size:15px;grid-column:1}
+.add{grid-column:2;grid-row:1/3;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;transition:scale .15s ease-out,background-color .2s ease-out}
+.add svg{grid-area:1/1;width:20px;height:20px;transition:opacity .3s var(--out),scale .3s var(--out),filter .3s var(--out)}
+.add .ok,.add.done .plus{opacity:0;scale:.25;filter:blur(4px)}
+.add.done .ok{opacity:1;scale:1;filter:none}
+.add.done{background:#04802D}
+
+/* Katalog */
+.cat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,7vw,120px);align-items:start}
+.tree{position:sticky;top:calc(var(--head) + 24px);padding:0 6%}
+.tree svg{width:100%;max-height:72vh;overflow:visible}
+.tree path{cursor:pointer;transform-box:fill-box;transform-origin:center;transition:translate .45s var(--out),opacity .3s ease-out,fill .3s ease-out}
+.tree path:not(.on){fill:#CCD4D6}
+.tree path.on{translate:var(--tx) var(--ty)}
+.rows li{border-top:1px solid var(--line)}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows h3{font-weight:400}
+.rows h3 button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;padding:22px 0;font-size:clamp(1.5rem,2.7vw,2.4rem);letter-spacing:-.02em;line-height:1.15}
+.rows h3 svg{width:22px;height:22px;flex:none;transition:rotate .3s var(--out)}
+.rows [aria-expanded=true] svg{rotate:45deg}
+.fold{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .4s var(--out),visibility 0s .4s}
+.open .fold{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .4s var(--out),visibility 0s}
+.fold>div{overflow:hidden;min-height:0}
+.fold p{color:var(--muted);margin-bottom:18px}
+.fold .slot{aspect-ratio:16/9;margin-bottom:26px}
+
+/* Hakkımızda */
+.about{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(36px,5vw,72px) 24px}
+.about h2{grid-column:1/11}
+.about .slot{grid-column:1/8;min-height:clamp(320px,40vw,620px)}
+.about .txt{grid-column:8/13;padding-left:clamp(0px,3vw,48px);align-self:end}
+.about .txt>p{font-size:19px;max-width:44ch}
+.facts{margin-top:36px}
+.facts div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid var(--line)}
+.facts dt{color:var(--muted)}
+.facts dd{text-align:right;font-variant-numeric:tabular-nums}
+
+/* Alt bölüm */
+footer{color:#fff;background:var(--slate-deep);padding:clamp(72px,9vw,140px) var(--pad) 40px}
+.foot{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(48px,8vw,130px)}
+.foot .big{width:min(100%,560px);height:auto}
+.ways{margin-top:clamp(40px,5vw,72px);display:grid;gap:22px}
+.ways dt{color:var(--muted-dark);font-size:15px}
+.ways dd{font-size:20px}
+.ways a{text-decoration:underline;text-decoration-color:rgb(255 255 255/.35);text-underline-offset:5px;text-decoration-thickness:1px}
+form h2{font-size:clamp(1.9rem,3.2vw,3rem)}
+form label{display:block;margin-top:26px;color:var(--muted-dark);font-size:15px}
+form input,form textarea{display:block;width:100%;margin-top:6px;padding:12px 0;background:none;border:0;border-bottom:1px solid #78838D;border-radius:0;font-size:19px;color:#fff;resize:vertical}
+form input:focus,form textarea:focus{outline:0;border-color:var(--green);box-shadow:0 1px var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:26px;background:#fff;color:var(--ink);font-weight:500;transition:scale .15s ease-out}
+form .btn{margin-top:30px}
+.btn:disabled{background:#3A434C;color:#C6CED5;cursor:not-allowed}
+.note{margin-top:14px;font-size:15px;color:var(--muted-dark)}
+.end{margin-top:clamp(64px,8vw,120px);padding:24px 90px 0 0;border-top:1px solid var(--line-dark);color:var(--muted-dark);font-size:15px}
+
+/* Hep görünen iletişim düğmeleri */
+.fab{position:fixed;z-index:60;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));display:grid;gap:12px}
+.fab a{position:relative;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--ink);box-shadow:0 0 0 1px rgb(0 0 0/.07),0 2px 5px rgb(0 0 0/.12),0 10px 26px rgb(0 0 0/.2);transition:scale .15s ease-out}
+.fab .wa{background:#25D366;color:#06270F}
+.fab svg{width:27px;height:27px}
+.fab span{position:absolute;right:calc(100% + 12px);white-space:nowrap;padding:9px 15px;border-radius:20px;background:var(--ink);color:#fff;font-size:15px;opacity:0;transform:translateX(8px);pointer-events:none;transition:opacity .15s ease-out,transform .15s ease-out}
+.fab a:focus-visible span{opacity:1;transform:none}
+.fab a:focus-visible{border-radius:50%}
+
+/* Alttan açılan onay ekranı */
+.fab{transition:transform .42s var(--out)}
+.fab.up{transform:translateY(calc(var(--ask-h,0px)*-1))}
+.fab [aria-expanded=true]{outline:2px solid #fff;outline-offset:3px}
+.ask-veil{position:fixed;inset:0;z-index:55;background:rgb(10 13 16/.55);opacity:0;visibility:hidden;transition:opacity .25s ease-out,visibility 0s .25s}
+.ask-veil.up{opacity:1;visibility:visible;transition:opacity .35s ease-out}
+.ask{position:fixed;z-index:58;inset:auto 0 0;min-height:50vh;min-height:50svh;max-height:100%;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:clamp(28px,4vw,52px) var(--pad) max(28px,env(safe-area-inset-bottom));background:var(--paper);border-radius:28px 28px 0 0;transform:translateY(100%);visibility:hidden;transition:transform .25s var(--out),visibility 0s .25s}
+.ask.up{transform:none;visibility:visible;transition:transform .42s var(--out)}
+.ask p{color:var(--muted);max-width:46ch}
+.ask .key{margin:14px 0 10px;color:var(--ink);font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.3;font-variant-numeric:tabular-nums}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.acts .btn{min-height:60px;border-radius:30px;font-size:18px}
+.acts .go{background:var(--ink);color:#fff;gap:12px;padding:0 32px 0 26px}
+.acts .go svg{width:24px;height:24px}
+.ask[data-kind=wa] .go{background:#25D366;color:#06270F}
+.acts .no{background:none;box-shadow:inset 0 0 0 1px #78838D}
+@media (max-height:600px){.fab.up{transform:none}.ask{padding-right:110px}}
+@media (max-width:480px){.acts .btn{width:100%}}
+
+/* Sepet ve telefon menüsü */
+.veil{position:fixed;inset:0;z-index:40;background:rgb(10 13 16/.55);opacity:0;visibility:hidden;transition:opacity .25s ease-out,visibility 0s .25s}
+.panel{position:fixed;z-index:50;inset:0 0 0 auto;width:min(460px,100%);background:var(--paper);display:flex;flex-direction:column;transform:translateX(100%);visibility:hidden;transition:transform .25s var(--out),visibility 0s .25s}
+.show.veil{opacity:1;visibility:visible;transition:opacity .35s ease-out}
+.show.panel{transform:none;visibility:visible;transition:transform .42s var(--out)}
+.panel header{display:flex;justify-content:space-between;align-items:center;padding:20px 28px;border-bottom:1px solid var(--line)}
+.panel h2{font-size:26px}
+.x{width:44px;height:44px;margin-right:-10px;display:grid;place-items:center}
+.x svg{width:22px;height:22px;rotate:45deg}
+.body{flex:1;overflow:auto;overscroll-behavior:contain;padding:8px 28px}
+.body li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.body li p{color:var(--muted);font-size:15px}
+.qty{display:flex;align-items:center;font-variant-numeric:tabular-nums}
+.qty button{width:44px;height:44px;font-size:22px}
+.empty{padding:28px 0;color:var(--muted)}
+.pay{padding:20px 100px 28px 28px;border-top:1px solid var(--line);min-height:238px}
+.pay .btn{background:var(--ink);color:#fff;width:100%;padding:0 16px}
+.pay .btn[hidden]{display:none}
+.pay p{margin-top:12px;font-size:14px;line-height:1.4;color:var(--muted)}
+.links a{display:block;padding:16px 0;font-size:32px;letter-spacing:-.02em;border-bottom:1px solid var(--line)}
+
+button:not(:disabled):active,.btn:not(:disabled):active,.fab a:active{scale:.96}
+.rows h3 button:active{scale:1}
+@media (hover:hover){
+  .nav a:hover::after{transform:scaleX(1);transform-origin:left}
+  .fab a:hover span{opacity:1;transform:none}
+  .add:not(.done):hover{background:#04802D}
+}
+@media (prefers-reduced-motion:no-preference){
+  .js .lamp{animation:light 1.8s .15s ease-out both}
+  .js .hero-text>*{animation:rise .7s .5s var(--out) both}
+  .js .hero-text>*+*{animation-delay:.6s}
+  .js .see .slot{clip-path:inset(14% 0 0 0 round 6px);opacity:0;transition:clip-path .9s var(--out),opacity .5s ease-out}
+  .js .see.in .slot{clip-path:inset(0 round 6px);opacity:1}
+}
+@keyframes light{0%{opacity:0}18%{opacity:.35}26%{opacity:.12}100%{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(12px);filter:blur(4px)}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01s!important;transition-delay:0s!important}
+  .tree path.on{translate:none}
+}
+@media (min-width:1000px){:root{--pad:clamp(100px,7.5vw,150px)}}
+@media (max-width:860px){
+  :root{--head:72px}
+  .logo svg{height:46px;width:120px}
+  .nav a{display:none}.nav{gap:8px}
+  .burger{display:grid!important;place-items:center;width:44px;height:44px;margin-right:-10px}
+  .burger svg{width:26px;height:26px}
+  .mark{left:50%;top:48%}
+  .lamp::before{background:radial-gradient(90% 52% at 50% 34%,rgb(205 220 232/.36),transparent 72%)}
+  .lamp::after{background:radial-gradient(62% 11% at 50% 56%,rgb(232 240 246/.45),transparent 100%)}
+  .head{display:block}.head p{margin-top:16px}
+  .goods .item{grid-column:span 6}
+  .goods .item:first-child{grid-column:span 12}
+  .goods .item .slot{height:58vw}
+  .goods .item:first-child .slot{height:92vw}
+  .slot{font-size:14px}
+  .cat,.foot{grid-template-columns:minmax(0,1fr)}
+  .tree{position:static;padding:0 16%}
+  .about h2,.about .slot,.about .txt{grid-column:1/-1}
+  .about .txt{padding:0}
+}
+@media (max-width:480px){.info{grid-template-columns:1fr}.add{grid-column:1;grid-row:auto;margin-top:10px}.item:first-child .info{grid-template-columns:1fr auto}.item:first-child .add{grid-column:2;grid-row:1/3;margin:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="113 191 662 254"><path fill="#F7B414" d="M200 207 210 333 115 282Z"/><path fill="#9BE22D" d="M212 193 262 235 219 290 201 206Z"/><path fill="#06B441" d="M264.500 234 308 266 234 358 228 316Z"/><path fill="#1CCBFF" d="M308 277V348L251 392 243.500 443 236 373Z"/><path fill="#F26A21" d="M116 288 210 355 213 441 195 395 148 375Z"/><g fill="none" stroke="currentColor" stroke-width="22"><path d="M427.500 219V313.500A41.500 41.500 0 1 1 386 272H427.500"/><circle cx="498" cy="313.500" r="41.500"/><path d="M650 355H608.500A41.500 41.500 0 1 1 650 313.500V355A42 42 0 0 1 608 397H598"/><path d="M720.500 355A41.500 41.500 0 1 1 762 313.500V355Z"/><path stroke-width="18" d="M561 264.500A68 68 0 0 1 615 245"/></g><g fill="none" stroke="currentColor" stroke-width="8.500"><circle cx="407" cy="400.500" r="15.300"/><path d="M439.250 386.250H452A6.900 6.900 0 0 1 452 400H439.250M452 400H454A7.375 7.375 0 0 1 454 414.750H439.250V382"/><path d="M493.250 382V414.750H513"/></g><g fill="currentColor" fill-rule="evenodd"><path d="M340 419V382H347.500L360 403 372.500 382H380V419H371.500V397L362 412.500H358L348.500 397V419Z"/><path d="M472 392.500H480.500V419H472Z"/><circle cx="476.250" cy="384" r="4.900"/><path d="M510 382H519.300L529.250 398 539.200 382H548.500L533.500 405.500V419H525V405.500Z"/><path d="M543.500 419 560 382H568.500L585 419H576L572.700 411H555.600L552.400 419ZM558.600 403.800H569.800L564.200 390.300Z"/></g></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="bar dark">
+    <a class="logo" href="#giris" aria-label="Doğa Mobilya, sayfa başı"><svg aria-hidden="true"><use href="#logo"/></svg></a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="#alisveris">Alışveriş</a>
+      <a href="#katalog">Katalog</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a href="#iletisim">İletişim</a>
+      <button class="cart" data-open="sepet">Sepet <span class="count">0</span></button>
+      <button class="burger" data-open="menu" aria-label="Menüyü aç"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.500h18M3 15.500h18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="stage">
+  <section class="hero" id="giris">
+    <div class="studio" data-photo="giris">
+      <div class="lamp"></div><div class="grain"></div>
+      <p class="mark">Stüdyo renderı eklenecek<small>images/giris.jpg, 2880 × 1620</small></p>
+    </div>
+    <div class="shade"></div>
+    <div class="hero-text">
+      <h1>Evin en sevilen köşesi burada başlar.</h1>
+      <p>Masadan yatağa, bebek odasından bahçeye. Çorum’da, Osmancık Caddesi’ndeyiz.</p>
+    </div>
+    <div class="dim"></div>
+  </section>
+
+  <div class="sheet" id="sheet">
+    <section id="alisveris">
+      <div class="head"><h2>Mağazadan seçtiklerimiz</h2><p>Beğendiğinizi sepete ekleyin, siparişinizi WhatsApp’tan tamamlayalım.</p></div>
+      <div class="goods" id="goods"></div>
+    </section>
+
+    <section id="katalog">
+      <div class="head"><h2>Beş yaprak, beş bölüm</h2></div>
+      <div class="cat">
+        <div class="tree" aria-hidden="true"><svg viewBox="113 191 197 254" id="tree"></svg></div>
+        <ol class="rows" id="rows"></ol>
+      </div>
+    </section>
+
+    <section id="hakkimizda" class="about">
+      <h2>Oturup denemeden karar vermeyin.</h2>
+      <div class="slot" data-photo="magaza"><span>Mağaza fotoğrafı eklenecek<small>images/magaza.jpg, 1800 × 1400</small></span></div>
+      <div class="txt">
+        <p>Doğa Mobilya Aksesuar, Çorum’da bir mobilya mağazası. Sandalyeye oturun, kumaşa dokunun, ölçünüzü getirin; birlikte bakalım. İsterseniz mağazadan alın, isterseniz adresinize getirelim.</p>
+        <dl class="facts">
+          <div><dt>Pazartesi–Cumartesi</dt><dd>09:00–19:00</dd></div>
+          <div><dt>Pazar</dt><dd>10:30–18:00</dd></div>
+          <div><dt>Google puanı</dt><dd>4,6 / 5 (36 yorum)</dd></div>
+        </dl>
+      </div>
+    </section>
+  </div>
+</div>
+</main>
+
+<footer id="iletisim">
+  <div class="foot">
+    <div>
+      <svg class="big" viewBox="113 191 662 254" role="img" aria-label="Doğa Mobilya"><use href="#logo" x="113" y="191" width="662" height="254"/></svg>
+      <dl class="ways">
+        <div><dt>Telefon</dt><dd><a href="tel:+905375660985">0537 566 09 85</a></dd></div>
+        <div><dt>E-posta</dt><dd id="mail">E-posta adresi eklenecek</dd></div>
+        <div><dt>Adres</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Do%C4%9Fa+Mobilya+Aksesuar+%C3%87orum" target="_blank" rel="noopener">Ulukavak, Osmancık Cd. No:266, Çorum</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://instagram.com/dogamobilyaaksesuar" target="_blank" rel="noopener">@dogamobilyaaksesuar</a></dd></div>
+      </dl>
+    </div>
+    <form id="form">
+      <h2>Bize yazın</h2>
+      <label>Adınız<input name="ad" autocomplete="name" required></label>
+      <label>Mesajınız<textarea name="mesaj" rows="4" required></textarea></label>
+      <button class="btn">E-posta gönder</button>
+      <p class="note" id="note"></p>
+    </form>
+  </div>
+  <p class="end">© 2026 Doğa Mobilya Aksesuar</p>
+</footer>
+
+<div class="veil" id="veil"></div>
+<aside class="panel" id="sepet" role="dialog" aria-modal="true" aria-labelledby="sepet-h">
+  <header><h2 id="sepet-h">Sepet</h2><button class="x" data-close aria-label="Sepeti kapat"><svg aria-hidden="true"><use href="#plus"/></svg></button></header>
+  <div class="body"><ul id="lines"></ul><p class="empty" id="empty">Sepetiniz boş. Ürünlerin yanındaki artı düğmesiyle ekleyebilirsiniz.</p></div>
+  <div class="pay"><a class="btn" id="order" target="_blank" rel="noopener" hidden>WhatsApp’tan sipariş ver</a><p>Fiyat ve teslimatı WhatsApp’ta netleştiriyoruz.</p></div>
+</aside>
+<aside class="panel" id="menu" role="dialog" aria-modal="true" aria-labelledby="menu-h">
+  <header><h2 id="menu-h">Menü</h2><button class="x" data-close aria-label="Menüyü kapat"><svg aria-hidden="true"><use href="#plus"/></svg></button></header>
+  <nav class="body links" aria-label="Telefon menüsü"><a href="#alisveris">Alışveriş</a><a href="#katalog">Katalog</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a></nav>
+</aside>
+<div class="sr" role="status" id="say"></div>
+
+<div class="fab" role="group" aria-label="Hızlı iletişim">
+  <a data-ask="yol" href="https://www.google.com/maps/dir/?api=1&destination=40.5685936,34.9424035" target="_blank" rel="noopener" aria-label="Yol tarifini başlat"><span aria-hidden="true">Yol tarifini başlat</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 21.2 12 12 21.2 2.8 12ZM9 14.5V12.5A1.5 1.5 0 0 1 10.5 11H15M13 8.8 15.2 11 13 13.2"/></svg></a>
+  <a class="wa" data-ask="wa" href="https://wa.me/905375660985" target="_blank" rel="noopener" aria-label="WhatsApp’tan yaz"><span aria-hidden="true">WhatsApp’tan yaz</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.480-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.040 1.016-1.040 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.200 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.360.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.870 9.870 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.860 9.860 0 0 1-1.510-5.260c.001-5.450 4.436-9.884 9.888-9.884 2.640 0 5.122 1.030 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.450-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.050 0C5.495 0 .160 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 0 0-3.480-8.413Z"/></svg></a>
+  <a data-ask="tel" href="tel:+905375660985" aria-label="Telefonla ara: 0537 566 09 85"><span aria-hidden="true">0537 566 09 85</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.750" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.500h3.600l1.700 4.700-2.200 1.700a13 13 0 0 0 6 6l1.700-2.200 4.700 1.700V19a1.800 1.800 0 0 1-1.900 1.800C10.500 20.300 3.700 13.500 3.200 5.400A1.800 1.800 0 0 1 5 3.500Z"/></svg></a>
+</div>
+
+<div class="ask-veil" id="ask-veil"></div>
+<section class="ask" id="ask" role="dialog" aria-modal="true" aria-labelledby="ask-h">
+  <div><h2 id="ask-h"></h2><p class="key" id="ask-key"></p><p id="ask-p"></p></div>
+  <div class="acts"><a class="btn go" id="ask-go"></a><button class="btn no" id="ask-no">Vazgeç</button></div>
+</section>
+
+<script>
+/* ---------- Buradan düzenle ---------- */
+const EPOSTA = '';                    // adres gelince yaz: 'ornek@site.com'
+const WHATSAPP = '905375660985';
+const URUNLER = [                     // fotoğraflar: images/urun-1.jpg ... urun-7.jpg
+  {ad:'Ürün adı eklenecek', bolum:'Masa ve sandalye', fiyat:'Fiyat eklenecek'},
+  {ad:'Ürün adı eklenecek', bolum:'Köşe takımı',      fiyat:'Fiyat eklenecek'},
+  {ad:'Ürün adı eklenecek', bolum:'Bahçe ve salıncak',fiyat:'Fiyat eklenecek'},
+  {ad:'Ürün adı eklenecek', bolum:'Masa ve sandalye', fiyat:'Fiyat eklenecek'},
+  {ad:'Ürün adı eklenecek', bolum:'Genç odası',       fiyat:'Fiyat eklenecek'},
+  {ad:'Ürün adı eklenecek', bolum:'Bebek odası',      fiyat:'Fiyat eklenecek'},
+  {ad:'Ürün adı eklenecek', bolum:'Yatak ve baza',    fiyat:'Fiyat eklenecek'}
+];
+const BOLUMLER = [                    // fotoğraflar: images/katalog-1.jpg ... katalog-5.jpg
+  {ad:'Masa ve sandalye', not:'Mutfak ve salon için masalar, sandalyeler.', renk:'#F7B414', d:'M200 207 210 333 115 282Z', it:['-9px','-6px']},
+  {ad:'Bahçe ve salıncak', not:'Bahçe takımları ve asma salıncaklar.', renk:'#9BE22D', d:'M212 193 262 235 219 290 201 206Z', it:['2px','-11px']},
+  {ad:'Genç odası', not:'Yatak, dolap ve çalışma masası bir arada.', renk:'#06B441', d:'M264.500 234 308 266 234 358 228 316Z', it:['9px','-5px']},
+  {ad:'Bebek odası', not:'Beşik, dolap ve şifonyer.', renk:'#1CCBFF', d:'M308 277V348L251 392 243.500 443 236 373Z', it:['9px','6px']},
+  {ad:'Yatak ve baza', not:'Yatak, baza ve başlık.', renk:'#F26A21', d:'M116 288 210 355 213 441 195 395 148 375Z', it:['-9px','6px']}
+];
+/* ------------------------------------- */
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const icon = (id, c='') => `<svg class="${c}" aria-hidden="true"><use href="#${id}"/></svg>`;
+
+$('#goods').innerHTML = URUNLER.map((u,i) => `<article class="item see">
+  <div class="slot" data-photo="urun-${i+1}"><span>Fotoğraf eklenecek<small>images/urun-${i+1}.jpg</small></span></div>
+  <div class="info"><h3>${u.ad}</h3><p>${u.bolum}, ${u.fiyat}</p>
+  <button class="add" data-add="${i}" aria-label="Ürün ${i+1}, ${u.bolum}: sepete ekle">${icon('plus','plus')}${icon('ok','ok')}</button></div></article>`).join('');
+
+$('#tree').innerHTML = BOLUMLER.map((b,i) => `<path d="${b.d}" fill="${b.renk}" data-leaf="${i}" style="--tx:${b.it[0]};--ty:${b.it[1]}"/>`).join('');
+$('#rows').innerHTML = BOLUMLER.map((b,i) => `<li><h3><button aria-expanded="false" aria-controls="b${i}" data-row="${i}">${b.ad}${icon('plus')}</button></h3>
+  <div class="fold" id="b${i}"><div><p>${b.not}</p><div class="slot" data-photo="katalog-${i+1}"><span>${b.ad} fotoğrafı eklenecek<small>images/katalog-${i+1}.jpg, 1600 × 900</small></span></div></div></div></li>`).join('');
+
+/* images klasörüne doğru adla konan fotoğraf kendiliğinden yerine geçer */
+$$('[data-photo]').forEach(el => {
+  const im = new Image();
+  im.alt = '';
+  im.onload = () => { el.querySelector('span,.mark').remove(); el.append(im); };
+  im.src = `images/${el.dataset.photo}.jpg`;
+});
+
+/* Katalog */
+let openRow = 0;
+const leaves = $$('#tree path'), rows = $$('#rows li');
+const light = n => leaves.forEach((l,i) => l.classList.toggle('on', n < 0 || i === n));
+function pick(n){
+  openRow = n === openRow && rows[n].classList.contains('open') ? -1 : n;
+  rows.forEach((r,i) => { r.classList.toggle('open', i === openRow); r.querySelector('button').setAttribute('aria-expanded', i === openRow); });
+  light(openRow);
+}
+pick(0);
+rows.forEach((r,i) => {
+  const b = r.querySelector('button');
+  b.onclick = () => pick(i);
+  b.onpointerenter = e => e.pointerType === 'mouse' && light(i);
+  b.onpointerleave = () => light(openRow);
+});
+leaves.forEach((l,i) => l.onclick = () => { if (i !== openRow) pick(i); });
+
+/* Üst menünün açık renkli kopyası */
+const top_ = $('#top'), dark = $('.bar.dark'), pale = dark.cloneNode(true);
+pale.className = 'bar light'; top_.append(pale);
+
+/* Kaydırma: sayfa girişin üstüne kapanır */
+const hero = $('.hero'), sheet = $('#sheet'), calm = matchMedia('(prefers-reduced-motion:reduce)');
+let queued = false;
+function frame(){
+  queued = false;
+  const r = sheet.getBoundingClientRect(), H = top_.offsetHeight;
+  const p = Math.min(1, Math.max(0, 1 - r.top / (hero.offsetHeight - 28)));
+  hero.style.setProperty('--s', calm.matches ? 1 : 1 - p * .07);
+  hero.style.setProperty('--d', p * .6);
+  hero.style.visibility = p >= 1 ? 'hidden' : '';
+  sheet.style.setProperty('--r', 28 * (1 - p) + 'px');
+  const lim = v => Math.min(H, Math.max(0, v)), a = lim(r.top), b = lim(r.bottom);
+  pale.style.clipPath = `inset(${a}px 0 ${H - b}px 0)`;
+  dark.style.clipPath = r.top > 0 ? `inset(0 0 ${H - a}px 0)` : `inset(${b}px 0 0 0)`;
+  dark.classList.toggle('solid', r.top <= 0);
+  const onPale = b - a > H / 2;
+  pale.inert = !onPale; dark.inert = onPale;
+}
+const ask = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
+addEventListener('scroll', ask, {passive:true}); addEventListener('resize', ask); frame();
+
+/* Stüdyo ışığı fareyi hafifçe izler */
+hero.addEventListener('pointermove', e => {
+  if (calm.matches || e.pointerType !== 'mouse') return;
+  hero.style.setProperty('--mx', (e.clientX / innerWidth - .5) * 9 + '%');
+  hero.style.setProperty('--my', (e.clientY / innerHeight - .5) * 4 + '%');
+});
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin:'0px 0px -8% 0px'});
+$$('.see').forEach(e => io.observe(e));
+
+/* Paneller */
+let back = null;
+const behind = [top_, $('#main'), $('#iletisim')];
+function show(id){
+  back = document.activeElement;
+  $('#' + id).classList.add('show'); $('#veil').classList.add('show');
+  behind.forEach(e => e.inert = true); document.documentElement.style.overflow = 'hidden';
+  $('#' + id + ' [data-close]').focus();
+}
+function hide(){
+  if (!$('.panel.show')) return;
+  $$('.show').forEach(e => e.classList.remove('show'));
+  behind.forEach(e => e.inert = false); document.documentElement.style.overflow = '';
+  back?.focus({preventScroll:true});
+}
+$('#veil').onclick = hide;
+
+/* Alttan açılan onay ekranı: bağlantı ancak içindeki düğmeyle açılır */
+const SORULAR = {
+  yol: {baslik:'Mağazaya yol tarifi', bilgi:'Ulukavak, Osmancık Cd. No:266, Çorum', not:'Google Haritalar açılacak ve bulunduğunuz yerden mağazaya yolu gösterecek.', dugme:'Yol tarifini başlat'},
+  wa:  {baslik:'WhatsApp’tan yazın', bilgi:'0537 566 09 85', not:'WhatsApp açılacak. Beğendiğiniz ürünün fotoğrafını da gönderebilirsiniz.', dugme:'WhatsApp ile iletişime geç'},
+  tel: {baslik:'Mağazayı arayın', bilgi:'0537 566 09 85', not:'Pazartesi–Cumartesi 09:00–19:00, Pazar 10:30–18:00 arası açığız.', dugme:'Telefonla ara'}
+};
+const box = $('#ask'), fab = $('.fab'), asks = $$('[data-ask]');
+let asker = null;
+function askOpen(a){
+  const q = SORULAR[a.dataset.ask], go = $('#ask-go');
+  asker = a; box.dataset.kind = a.dataset.ask;
+  $('#ask-h').textContent = q.baslik; $('#ask-key').textContent = q.bilgi; $('#ask-p').textContent = q.not;
+  go.innerHTML = a.querySelector('svg').outerHTML + q.dugme;
+  go.href = a.href; go.target = a.target; go.rel = 'noopener';
+  asks.forEach(x => x.setAttribute('aria-expanded', x === a));
+  fab.style.setProperty('--ask-h', box.offsetHeight + 'px');
+  [box, fab, $('#ask-veil')].forEach(e => e.classList.add('up'));
+  [...behind, $('#sepet'), $('#menu')].forEach(e => e.inert = true);
+  document.documentElement.style.overflow = 'hidden';
+  go.focus({preventScroll:true});
+}
+function askClose(){
+  if (!asker) return;
+  [box, fab, $('#ask-veil')].forEach(e => e.classList.remove('up'));
+  asks.forEach(x => x.setAttribute('aria-expanded', false));
+  const drawer = !!$('.panel.show');
+  $('#sepet').inert = $('#menu').inert = false;
+  behind.forEach(e => e.inert = drawer);
+  document.documentElement.style.overflow = drawer ? 'hidden' : '';
+  asker.focus({preventScroll:true}); asker = null;
+}
+asks.forEach(a => {
+  a.setAttribute('role', 'button'); a.setAttribute('aria-haspopup', 'dialog'); a.setAttribute('aria-expanded', false);
+  a.onclick = e => { e.preventDefault(); a === asker ? askClose() : askOpen(a); };
+  a.onkeydown = e => { if (e.key === ' ') { e.preventDefault(); a.click(); } };
+});
+$('#ask-no').onclick = $('#ask-veil').onclick = askClose;
+$('#ask-go').onclick = () => setTimeout(askClose, 0);
+addEventListener('resize', () => asker && fab.style.setProperty('--ask-h', box.offsetHeight + 'px'));
+addEventListener('keydown', e => e.key === 'Escape' && (asker ? askClose() : hide()));
+
+/* Sepet */
+const cart = new Map();
+function draw(){
+  const total = [...cart.values()].reduce((a,b) => a + b, 0);
+  $$('.count').forEach(c => c.textContent = total);
+  $('#lines').innerHTML = [...cart].map(([i,n]) => `<li><div>${URUNLER[i].ad} (${i+1})<p>${URUNLER[i].bolum}</p></div>
+    <div class="qty"><button data-less="${i}" aria-label="Azalt">−</button><span>${n}</span><button data-more="${i}" aria-label="Artır">+</button></div></li>`).join('');
+  $('#empty').hidden = total > 0; $('#order').hidden = !total;
+  $('#order').href = `https://wa.me/${WHATSAPP}?text=` + encodeURIComponent('Merhaba, şu ürünleri sipariş etmek istiyorum:\n' + [...cart].map(([i,n]) => `${n} adet ${URUNLER[i].ad} (${URUNLER[i].bolum}, no ${i+1})`).join('\n'));
+}
+const change = (i,d) => { const n = (cart.get(i) || 0) + d; n > 0 ? cart.set(i,n) : cart.delete(i); draw(); };
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-open],[data-close],[data-add],[data-less],[data-more],.links a'); if (!t) return;
+  const d = t.dataset;
+  if ('open' in d) show(d.open);
+  else if ('close' in d || t.matches('.links a')) hide();
+  else if ('add' in d) {
+    change(+d.add, 1); $('#say').textContent = 'Sepete eklendi';
+    t.classList.add('done'); clearTimeout(t.timer); t.timer = setTimeout(() => t.classList.remove('done'), 1400);
+  } else {
+    const less = 'less' in d, i = +(less ? d.less : d.more);
+    change(i, less ? -1 : 1);
+    ($(`[data-${less ? 'less' : 'more'}="${i}"]`) || $('#sepet [data-close]')).focus();
+  }
+});
+
+/* E-posta */
+if (EPOSTA) $('#mail').innerHTML = `<a href="mailto:${EPOSTA}">${EPOSTA}</a>`;
+else { $('#form .btn').disabled = true; $('#note').textContent = 'E-posta adresi eklenince bu düğme çalışacak.'; }
+$('#form').onsubmit = e => {
+  e.preventDefault(); const f = new FormData(e.target);
+  location.href = `mailto:${EPOSTA}?subject=${encodeURIComponent('Web sitesinden mesaj: ' + f.get('ad'))}&body=${encodeURIComponent(f.get('mesaj'))}`;
+};
+draw();
+</script>
+</body>
+</html>
