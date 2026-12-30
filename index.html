@@ -461,6 +461,28 @@ function hide(){
 }
 $('#veil').onclick = hide;
 
+/* WhatsApp: telefonda doğrudan uygulama, yüklü değilse mağaza; bilgisayarda WhatsApp Web */
+const CIHAZ = /Android/i.test(navigator.userAgent) ? 'android'
+  : /iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1) ? 'ios' : 'bilgisayar';
+const APP_STORE = 'https://apps.apple.com/app/id310633997';
+const PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.whatsapp';
+function waBagla(a, metin){
+  const q = `send?phone=${WHATSAPP}` + (metin ? `&text=${encodeURIComponent(metin)}` : '');
+  // Android'de uygulama yoksa tarayıcı kendisi Play Store'a geçer
+  a.href = CIHAZ === 'android' ? `intent://${q}#Intent;scheme=whatsapp;S.browser_fallback_url=${encodeURIComponent(PLAY_STORE)};end`
+    : CIHAZ === 'ios' ? `whatsapp://${q}` : `https://web.whatsapp.com/${q}`;
+  a.target = CIHAZ === 'bilgisayar' ? '_blank' : '';
+}
+waBagla($('[data-ask=wa]'));
+// iPhone "uygulama yok" bilgisini vermez: sayfa 2,5 saniye sonra hâlâ öndeyse App Store açılır
+if (CIHAZ === 'ios') document.addEventListener('click', e => {
+  if (e.defaultPrevented || !e.target.closest('a[href^="whatsapp:"]')) return;
+  const iptal = () => { clearTimeout(t); document.removeEventListener('visibilitychange', gizli); removeEventListener('pagehide', iptal); };
+  const gizli = () => document.hidden && iptal();
+  const t = setTimeout(() => { iptal(); location.href = APP_STORE; }, 2500);
+  document.addEventListener('visibilitychange', gizli); addEventListener('pagehide', iptal);
+});
+
 /* Alttan açılan onay ekranı: bağlantı ancak içindeki düğmeyle açılır */
 const SORULAR = {
   yol: {baslik:'Mağazaya yol tarifi', bilgi:'Ulukavak, Osmancık Cd. No:266, Çorum', not:'Google Haritalar açılacak ve bulunduğunuz yerden mağazaya yolu gösterecek.', dugme:'Yol tarifini başlat'},
@@ -510,7 +532,7 @@ function draw(){
   $('#lines').innerHTML = [...cart].map(([i,n]) => `<li><div>${URUNLER[i].ad} (${i+1})<p>${URUNLER[i].bolum}</p></div>
     <div class="qty"><button data-less="${i}" aria-label="Azalt">−</button><span>${n}</span><button data-more="${i}" aria-label="Artır">+</button></div></li>`).join('');
   $('#empty').hidden = total > 0; $('#order').hidden = !total;
-  $('#order').href = `https://wa.me/${WHATSAPP}?text=` + encodeURIComponent('Merhaba, şu ürünleri sipariş etmek istiyorum:\n' + [...cart].map(([i,n]) => `${n} adet ${URUNLER[i].ad} (${URUNLER[i].bolum}, no ${i+1})`).join('\n'));
+  waBagla($('#order'), 'Merhaba, şu ürünleri sipariş etmek istiyorum:\n' + [...cart].map(([i,n]) => `${n} adet ${URUNLER[i].ad} (${URUNLER[i].bolum}, no ${i+1})`).join('\n'));
 }
 const change = (i,d) => { const n = (cart.get(i) || 0) + d; n > 0 ? cart.set(i,n) : cart.delete(i); draw(); };
 document.addEventListener('click', e => {
